@@ -1,0 +1,43 @@
+package basic;
+
+import java.sql.SQLOutput;
+
+public class TypeCasting {
+    public static void main(String[] args){
+
+//        # TypeCasting
+
+//        int num = (int)(68.64);
+//        System.out.println(num);
+//
+//        # promation of typecasting expression
+
+//        int a = 257;
+//        byte b = (byte)(a);
+//        System.out.println(b);
+
+
+//        byte a = 40;
+//        byte b = 50;
+//        byte c = 100;
+//        int d = a*b/c;
+//        System.out.println(d);
+
+//        byte b = 50;
+//        b = b*2;
+
+//        int Number = 'A';
+//        System.out.println(Number);
+
+
+        byte b =42;
+        char c = 'a';
+        short s = 3355;
+        int i = 50000;
+        float f = 552.55f;
+        double d = 0.6555;
+        double result = (f * b) + (i/c)-(d*s);
+        System.out.println((f * b) +" " +(i / c)+"  " +(d*s));
+        System.out.println(result);
+    }
+}
